@@ -1,0 +1,9 @@
+{
+  "name": "camera-daybook",
+  "version": "1.0.0",
+  "description": "Calendar based local camera recording viewer",
+  "main": "main.cjs",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win nsis" },
+  "devDependencies": { "electron": "^35.0.0", "electron-builder": "^26.0.0" },
+  "build": { "appId": "com.local.cameradaybook", "productName": "Camera Daybook", "files": ["main.cjs", "preload.cjs", "index.html", "styles.css", "renderer.js", "package.json"], "win": { "target": "nsis" } }
+}
